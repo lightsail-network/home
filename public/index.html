@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lightsail Network: Empower the Stellar ecosystem</title>
+    <meta name="description" content="Lightsail Network builds open-source tools and infrastructure for the Stellar ecosystem: SDKs, wallets, hardware wallet apps, RPC endpoints and validators.">
+    <link rel="canonical" href="https://lightsail.network/">
+    <meta name="theme-color" content="#0d0d0d">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='4' y='23' font-family='monospace' font-size='20' font-weight='bold' fill='%2300ff00'>>_</text></svg>">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lightsail.network/">
+    <meta property="og:site_name" content="Lightsail Network">
+    <meta property="og:title" content="Lightsail Network">
+    <meta property="og:description" content="Empower the Stellar ecosystem">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Lightsail Network">
+    <meta name="twitter:description" content="Empower the Stellar ecosystem">
+
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #00ff00;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', Courier, monospace;
+            padding: 2rem;
+            line-height: 1.4;
+            text-shadow: 0 0 5px #00ff00;
+        }
+
+        .terminal {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            padding: 0;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .prompt::before {
+            content: "$ ";
+            color: #00ff00;
+        }
+
+        .cursor {
+            animation: blink 1s step-start infinite;
+            background: #00ff00;
+            display: inline-block;
+            width: 8px;
+            height: 15px;
+            vertical-align: middle;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        a {
+            color: #00ff00;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        a:hover,
+        a:focus-visible {
+            background: #003300;
+            padding: 2px 4px;
+            margin: -2px -4px;
+        }
+
+        a:focus-visible {
+            outline: 1px solid #00ff00;
+            outline-offset: 0;
+        }
+
+        .projects {
+            list-style: none;
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .projects li {
+            /* hanging indent so wrapped lines align after the "> " marker */
+            padding-left: 2ch;
+            text-indent: -2ch;
+        }
+
+        .projects li::before {
+            content: "> ";
+        }
+
+        .ascii-art {
+            font-family: inherit;
+            /* 80 columns ≈ 48em wide; shrink on narrow screens instead of overflowing */
+            font-size: min(12px, calc((100vw - 4rem) / 50));
+            line-height: 1.2;
+            margin: 20px 0;
+            overflow-x: auto;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor {
+                animation: none;
+            }
+
+            a {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="terminal">
+        <h1 class="visually-hidden">Lightsail Network</h1>
+        <pre class="ascii-art" aria-hidden="true">
+ _     _       _     _             _ _   _   _      _                      _
+| |   (_) __ _| |__ | |_ ___  __ _(_) | | \ | | ___| |___      _____  _ __| | __
+| |   | |/ _` | '_ \| __/ __|/ _` | | | |  \| |/ _ \ __\ \ /\ / / _ \| '__| |/ /
+| |___| | (_| | | | | |_\__ \ (_| | | | | |\  |  __/ |_ \ V  V / (_) | |  |   <
+|_____|_|\__, |_| |_|\__|___/\__,_|_|_| |_| \_|\___|\__| \_/\_/ \___/|_|  |_|\_\
+         |___/</pre>
+
+        <p class="prompt">MISSION: Empower the Stellar ecosystem</p>
+        <p class="prompt">PROJECTS:</p>
+        <ul class="projects">
+            <li><a href="https://github.com/StellarCN/py-stellar-base" target="_blank" rel="noopener">Stellar Python SDK</a></li>
+            <li><a href="https://github.com/lightsail-network/java-stellar-sdk" target="_blank" rel="noopener">Stellar Java SDK</a></li>
+            <li><a href="https://manateewallet.com" target="_blank" rel="noopener">Manatee Wallet</a></li>
+            <li><a href="https://quasar.lightsail.network/" target="_blank" rel="noopener">Quasar</a></li>
+            <li><a href="https://crossmesh.xyz/" target="_blank" rel="noopener">Cross Mesh - Native USDC Bridge</a></li>
+            <li><a href="https://xlm.sh" target="_blank" rel="noopener">xlm.sh</a></li>
+            <li><a href="https://sorobanrpc.com/" target="_blank" rel="noopener">Soroban RPC Endpoint</a></li>
+            <li><a href="https://radar.withobsrvr.com/organizations/67feea9f0bd82af3e7d534f6c5e3e0c8" target="_blank" rel="noopener">Stellar Full Validators</a></li>
+            <li><a href="https://github.com/lightsail-network/app-stellar" target="_blank" rel="noopener">Stellar Ledger App</a></li>
+            <li><a href="https://github.com/trezor/trezor-firmware" target="_blank" rel="noopener">Stellar Trezor App</a></li>
+            <li><a href="https://github.com/lightsail-network/lumensigner" target="_blank" rel="noopener">LumenSigner</a></li>
+        </ul>
+        <p class="prompt">GITHUB: <a href="https://github.com/lightsail-network" target="_blank" rel="noopener">github.com/lightsail-network</a></p>
+        <span class="cursor" aria-hidden="true"></span>
+    </main>
+</body>
+</html>

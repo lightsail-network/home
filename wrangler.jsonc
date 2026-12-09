@@ -1,0 +1,10 @@
+// lightsail.network on Cloudflare Workers: static assets only, no Worker script.
+// Response headers (CSP, CORS for stellar.toml) come from public/_headers.
+// The custom domain is attached in the dashboard.
+{
+  "name": "lightsail-home",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
