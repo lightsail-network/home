@@ -8,7 +8,7 @@
     <link rel="canonical" href="https://lightsail.network/">
     <meta name="theme-color" content="#0d0d0d">
     <meta name="color-scheme" content="dark">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='4' y='23' font-family='monospace' font-size='20' font-weight='bold' fill='%2300ff00'>>_</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='4' y='23' font-family='monospace' font-size='20' font-weight='bold' fill='%2333ff66'>>_</text></svg>">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lightsail.network/">
@@ -22,11 +22,13 @@
     <style>
         body {
             background-color: #0d0d0d;
-            color: #00ff00;
+            color: #33ff66;
             font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', Courier, monospace;
             padding: 2rem;
             line-height: 1.4;
-            text-shadow: 0 0 5px #00ff00;
+            text-shadow: 0 0 6px rgba(51, 255, 102, 0.35);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         .terminal {
@@ -48,12 +50,12 @@
 
         .prompt::before {
             content: "$ ";
-            color: #00ff00;
+            color: #33ff66;
         }
 
         .cursor {
             animation: blink 1s step-start infinite;
-            background: #00ff00;
+            background: #33ff66;
             display: inline-block;
             width: 8px;
             height: 15px;
@@ -65,7 +67,7 @@
         }
 
         a {
-            color: #00ff00;
+            color: #33ff66;
             text-decoration: none;
             transition: background-color 0.3s ease;
         }
@@ -78,7 +80,7 @@
         }
 
         a:focus-visible {
-            outline: 1px solid #00ff00;
+            outline: 1px solid #33ff66;
             outline-offset: 0;
         }
 
