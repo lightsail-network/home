@@ -2,7 +2,7 @@
 // Response headers (CSP, CORS for stellar.toml) come from public/_headers.
 // The custom domain is attached in the dashboard.
 {
-  "name": "lightsail-home",
+  "name": "lightsail-network-home",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public"
